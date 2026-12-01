@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Emily Lamin - Developer Banner">
+</p>
 # Olá! Eu sou a Emily 👋
 
 <h3 align="center">💻 Desenvolvedora em formação | Tecnologia & Desenvolvimento Web</h3>
