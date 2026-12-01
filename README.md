@@ -2,7 +2,7 @@
   <img src="Banner%20Tech%20de%20Emily%20Lamin.png" width="100%" alt="Emily Lamin - Developer Banner">
 </p>
 
-<h3 align="center">💻 Desenvolvedora em formação | Tecnologia & Desenvolvimento Web</h3>
+<h3 align="center">Desenvolvedora em formação | Tecnologia & Desenvolvimento Web</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/">
