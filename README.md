@@ -40,14 +40,6 @@ Gosto de transformar ideias em projetos, aprender coisas novas e desenvolver min
 - **Sistema de Controle de Estoque:** projeto para cadastro de produtos e gerenciamento de quantidades.
 - **Landing Pages:** criação de páginas digitais para apresentação de negócios.
 
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lamiincyber&show_icons=true&theme=tokyonight&hide_border=true">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lamiincyber&layout=compact&theme=tokyonight&hide_border=true">
-</p>
-
----
 
 <p align="center">
   ✨ Transformando ideias em projetos e conhecimento em evolução.
