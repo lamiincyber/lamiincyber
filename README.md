@@ -40,7 +40,3 @@ Gosto de transformar ideias em projetos, aprender coisas novas e desenvolver min
 - **Sistema de Controle de Estoque:** projeto para cadastro de produtos e gerenciamento de quantidades.
 - **Landing Pages:** criação de páginas digitais para apresentação de negócios.
 
-
-<p align="center">
-  ✨ Transformando ideias em projetos e conhecimento em evolução.
-</p>
