@@ -34,9 +34,3 @@ Gosto de transformar ideias em projetos, aprender coisas novas e desenvolver min
   <img src="https://skillicons.dev/icons?i=python,html,css,js,java,react,tailwind,git,github,vscode,sqlite&theme=dark">
 </p>
 
-### 📂 Projetos em destaque
-
-- **Dashboard de Controle Financeiro:** aplicação desenvolvida com React, Vite e Tailwind CSS para organização financeira pessoal.
-- **Sistema de Controle de Estoque:** projeto para cadastro de produtos e gerenciamento de quantidades.
-- **Landing Pages:** criação de páginas digitais para apresentação de negócios.
-
